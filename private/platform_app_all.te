@@ -122,7 +122,7 @@ get_prop(platform_app_all, qemu_hw_prop)
 # allow platform apps to read sys.boot.reason.last
 get_prop(platform_app_all, last_boot_reason_prop)
 
-# allow systemui access to bluetooth_lea_prop
+# allow platform apps to check if audio sharing is supported
 get_prop(platform_app_all, bluetooth_lea_prop)
 
 # allow platform apps to create symbolic link
